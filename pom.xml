@@ -35,7 +35,7 @@
     </issueManagement>
     <properties>
         <assertj.version>3.27.7</assertj.version>
-        <awaitility.version>4.3.0</awaitility.version>
+        <awaitility.version>4.4.0</awaitility.version>
         <async.http.client.version>3.0.2</async.http.client.version>
         <commons-text.version>1.15.0</commons-text.version>
         <connect-json.version>4.4.0</connect-json.version>
@@ -53,8 +53,8 @@
         <maven.compiler.source>17</maven.compiler.source>
         <maven.compiler.target>17</maven.compiler.target>
         <maven.plugin.validation>VERBOSE</maven.plugin.validation>
-        <mock-oauth2-server.version>7.0.1</mock-oauth2-server.version>
-        <mockito.version>5.24.0</mockito.version>
+        <mock-oauth2-server.version>7.0.2</mock-oauth2-server.version>
+        <mockito.version>5.25.0</mockito.version>
         <micrometer.version>1.18.0</micrometer.version>
         <okhttp.version>5.5.1</okhttp.version>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
