@@ -142,7 +142,7 @@
         <dependency>
             <groupId>com.nimbusds</groupId>
             <artifactId>oauth2-oidc-sdk</artifactId>
-            <version>11.39</version>
+            <version>11.39.1</version>
         </dependency>
         <dependency>
             <groupId>org.apache.commons</groupId>
@@ -333,7 +333,7 @@
             <plugin>
                 <groupId>org.codehaus.mojo</groupId>
                 <artifactId>build-helper-maven-plugin</artifactId>
-                <version>3.8.0</version>
+                <version>3.9.0</version>
                 <executions>
                     <execution>
                         <id>attach-artifacts</id>
