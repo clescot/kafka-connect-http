@@ -35,7 +35,7 @@
     </issueManagement>
     <properties>
         <assertj.version>3.27.7</assertj.version>
-        <awaitility.version>4.4.0</awaitility.version>
+        <awaitility.version>4.4.1</awaitility.version>
         <async.http.client.version>3.0.2</async.http.client.version>
         <commons-text.version>1.15.0</commons-text.version>
         <connect-json.version>4.4.0</connect-json.version>
@@ -48,14 +48,14 @@
         <jacoco.version>0.8.12</jacoco.version>
         <json.assert.version>1.5.3</json.assert.version>
         <junit.version>6.1.3</junit.version>
-        <logback.version>1.6.8</logback.version>
+        <logback.version>1.6.10</logback.version>
         <maven.compiler.release>17</maven.compiler.release>
         <maven.compiler.source>17</maven.compiler.source>
         <maven.compiler.target>17</maven.compiler.target>
         <maven.plugin.validation>VERBOSE</maven.plugin.validation>
         <mock-oauth2-server.version>8.1.0</mock-oauth2-server.version>
         <mockito.version>5.25.0</mockito.version>
-        <micrometer.version>1.18.0</micrometer.version>
+        <micrometer.version>1.18.1</micrometer.version>
         <okhttp.version>5.5.1</okhttp.version>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
@@ -69,7 +69,7 @@
         <sonar.organization>clescot</sonar.organization>
         <sonar.projectKey>clescot_kafka-connect-http</sonar.projectKey>
         <testcontainers.version>1.21.4</testcontainers.version>
-        <wiremock.version>3.13.2</wiremock.version>
+        <wiremock.version>3.13.3</wiremock.version>
     </properties>
     <modules>
         <module>http-core</module>
